@@ -1,0 +1,18 @@
+```
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+The fingerprint of the key the releases on Github are signed with is:
+8E:FE:2B:6A:58:D8:55:28:28:6A:55:F4:19:33:12:30:8D:35:96:E5.
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2
+
+iQEcBAEBCAAGBQJXYbj9AAoJEB+2WAU84nGWnY4H/3DttMVCDrdABXo4tbUjA2Ml
+erDLRHAOevGWa/IqGrnOQ+6OX14uxG6llMR+HIQnDfsaX6GP42iXU26DiKL3aVfC
+RPu111lxjb6rV5hgO77swNEMN6xHv/ks/aRYeZ9AwfKXkd7Qpo8xJP9OlY0gmUmj
+MYs/S/8mqolIgnSiM0KCpMXRNnO5jdjpTRTUqCM5owYmHburQzdumY7y4EM+MNrl
+mbfSkqMeH6gt4pA97Z5617KVMm3/4KMdRr6E6KYAZ/gETkgnkaOgOwfZ4B/DmtuO
+osTb/h6fvgHaFZQ+p26Ox9h95zvckqpEh6dMgCzZTkRRX3PE/ETBWhptK5gC4W8=
+=kDKQ
+-----END PGP SIGNATURE-----
+```
